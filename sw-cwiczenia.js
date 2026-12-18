@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gitarowe-cwiczenia-v14';
+const CACHE_NAME = 'gitarowe-cwiczenia-v14-contact-receipt-v1';
 const APP_SHELL = [
   './',
   './manifest-cwiczenia.webmanifest',
